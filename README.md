@@ -16,8 +16,6 @@ Trường Đại học Công nghệ Thông tin, ĐHQG-HCM
 | Slide trình bày | [CS2205.AUG2026.DeCuong.Slide.pdf](CS2205.AUG2026.DeCuong.Slide.pdf) |
 | Poster A3 | [CS2205.AUG2026.DeCuong.Poster.pdf](CS2205.AUG2026.DeCuong.Poster.pdf) |
 
-File gốc (chỉnh sửa được) nằm trong thư mục [`source/`](source/): đề cương (`.docx`), slide và poster (`.pptx`).
-
 **Video trình bày (YouTube):** https://www.youtube.com/watch?v=seY1Qm0Z4Pg
 
 ## Tóm tắt
